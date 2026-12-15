@@ -807,6 +807,13 @@ $$('.stat').forEach(function(s){cio.observe(s)});
       $('.cl a',el).style.pointerEvents='auto';
       $('.cl a',el).style.textDecoration='underline';
       $('.cl a',el).setAttribute('aria-label','Visit Madewell official website (opens in a new tab)');
+    }else if(r.client==='Trellis Energy'){
+      $('.cl a',el).href='https://trellisenergy.com/';
+      $('.cl a',el).target='_blank';
+      $('.cl a',el).rel='noopener noreferrer';
+      $('.cl a',el).style.pointerEvents='auto';
+      $('.cl a',el).style.textDecoration='underline';
+      $('.cl a',el).setAttribute('aria-label','Visit Trellis Energy official website (opens in a new tab)');
     }else{
       $('.cl a',el).style.pointerEvents='none';
     }
