@@ -800,6 +800,13 @@ $$('.stat').forEach(function(s){cio.observe(s)});
       $('.cl a',el).style.pointerEvents='auto';
       $('.cl a',el).style.textDecoration='underline';
       $('.cl a',el).setAttribute('aria-label','Visit Compeer Financial official website (opens in a new tab)');
+    }else if(r.client==='Madewell'){
+      $('.cl a',el).href='https://www.madewell.com/';
+      $('.cl a',el).target='_blank';
+      $('.cl a',el).rel='noopener noreferrer';
+      $('.cl a',el).style.pointerEvents='auto';
+      $('.cl a',el).style.textDecoration='underline';
+      $('.cl a',el).setAttribute('aria-label','Visit Madewell official website (opens in a new tab)');
     }else{
       $('.cl a',el).style.pointerEvents='none';
     }
