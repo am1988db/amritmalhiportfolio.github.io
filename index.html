@@ -779,6 +779,13 @@ $$('.stat').forEach(function(s){cio.observe(s)});
       $('.cl a',el).style.pointerEvents='auto';
       $('.cl a',el).style.textDecoration='underline';
       $('.cl a',el).setAttribute('aria-label','Visit AmerisourceBergen official website (opens in a new tab)');
+    }else if(r.client==='Flagstar Bank'){
+      $('.cl a',el).href='https://www.flagstar.com/';
+      $('.cl a',el).target='_blank';
+      $('.cl a',el).rel='noopener noreferrer';
+      $('.cl a',el).style.pointerEvents='auto';
+      $('.cl a',el).style.textDecoration='underline';
+      $('.cl a',el).setAttribute('aria-label','Visit Flagstar Bank official website (opens in a new tab)');
     }else{
       $('.cl a',el).style.pointerEvents='none';
     }
