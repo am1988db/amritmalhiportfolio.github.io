@@ -786,6 +786,13 @@ $$('.stat').forEach(function(s){cio.observe(s)});
       $('.cl a',el).style.pointerEvents='auto';
       $('.cl a',el).style.textDecoration='underline';
       $('.cl a',el).setAttribute('aria-label','Visit Flagstar Bank official website (opens in a new tab)');
+    }else if(r.client==='Bio-Rad Laboratories'){
+      $('.cl a',el).href='https://www.bio-rad.com/';
+      $('.cl a',el).target='_blank';
+      $('.cl a',el).rel='noopener noreferrer';
+      $('.cl a',el).style.pointerEvents='auto';
+      $('.cl a',el).style.textDecoration='underline';
+      $('.cl a',el).setAttribute('aria-label','Visit Bio-Rad Laboratories official website (opens in a new tab)');
     }else{
       $('.cl a',el).style.pointerEvents='none';
     }
